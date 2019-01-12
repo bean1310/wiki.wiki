@@ -6,6 +6,8 @@ pleromaユーザで以下を行う.
 
 終わり
 
+自動更新がなんかうまくいかんのでこんなことになってる...
+
 ## Pleromaアップデート
 
 [Updating your instance · Wiki · Pleroma / pleroma](https://git.pleroma.social/pleroma/pleroma/wikis/Updating%20your%20instance#fnref1)
